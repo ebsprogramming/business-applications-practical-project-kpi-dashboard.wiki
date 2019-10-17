@@ -2,15 +2,15 @@ Joonas Lahe, Toomas Soha, Jani Mäenpää
 October 2019
 
 * Dashboard needs to include the following views:
-* * Summary view
-* * Service view
-* * Forecast view
+1. Summary view
+2. Service view
+3. Forecast view
 
 * Summary view needs to show the following KPI-s
-* * BIAS W-4
-* * FA W-4
-* * PO
-* * SSL
+1. BIAS W-4
+2. FA W-4
+3. PO
+4. SSL
 
 * All the summary view graphs need to include target and actual value comparison
 * Summary view X-axis of the graphs need to show the KPI value as % and y-axis the week numbers.
