@@ -17,7 +17,7 @@ Results analysis includes comparing actual and forecasted performance, to track,
 Root cause analysis can be used to track down which products drove the results and which products were negatively impacting them. Dashboard is particularly useful for this matter due to the possibility of quick dive through into the contribution analysis product by product.  
 
 ## Use cases
-![Use cases](https://imgur.com/1xo413A)
+![Use cases](https://i.imgur.com/HQXXiC4.png)
  
 ### Use case 1
 
@@ -43,11 +43,12 @@ Similar solution could also be done with AWS Quicksight service, but the main de
 
 ### General overview of the architecture
 
-![Architecture](https://imgur.com/undefined)
+![Architecture](https://i.imgur.com/kvpeaaC.png)
 
 ### Datasource
 Our existing Excel file contains the following data model
- 
+
+![Datamodel](https://i.imgur.com/f0eIzYm.png)
 
 From this data model we need the following main KPI-s. Some of them need to be calculated based on the base data.
 
