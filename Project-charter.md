@@ -1,5 +1,3 @@
-# Project Charter
-
 Joonas Lahe, Toomas Soha, Jani Mäenpää
 October 2019
 
