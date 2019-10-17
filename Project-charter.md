@@ -20,13 +20,11 @@ Develop a dashboard in Power BI with overview of supply chain planning primary K
 * Final dashboard
 
 ## Schedule
-•	Work breakdown
 * Initial data is needed from Supply chain department, with the help of business analyst
 * The Business analyst or IT person builds, tests and validates the database in estimated time of one week
 * Afterwards monthly, quarterly or annual checks with business analyst and the supply chain department can be made to check the project and if any additions are needed 
 
 ## Resources
-Internal company resources 
 * Manpower
 * Hardware and Software
 * Power BI licence (company already has the licence)
@@ -35,7 +33,6 @@ Internal company resources
 Estimation for project time is 40 hours for one business analyst or IT person, who knows how to operate Power BI. Business resources are requested for definition of data and key KPIs, when needed
 
 Organization/roles and responsibilities
-•	Team formation and structure
 * IT lead
 * Business analyst 
 * Supply Chain lead
