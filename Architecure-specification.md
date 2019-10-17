@@ -17,9 +17,8 @@ Results analysis includes comparing actual and forecasted performance, to track,
 Root cause analysis can be used to track down which products drove the results and which products were negatively impacting them. Dashboard is particularly useful for this matter due to the possibility of quick dive through into the contribution analysis product by product.  
 
 ## Use cases
-
+![Use cases](https://imgur.com/1xo413A)
  
-
 ### Use case 1
 
 The supply chain employee can quickly visualize key KPIs from the dashboard to show in company meetings. The dashboard eliminates manual labour, when data is directly drawn from company database. KPIs show where company has performed and where it has improvements to do. 
@@ -42,27 +41,9 @@ For building the dashboard we are going to use Microsoft Power BI software. Powe
 
 Similar solution could also be done with AWS Quicksight service, but the main decision point to use Microsoft Power BI is the fact that Saku is already using this tool very commonly throughout the company.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ### General overview of the architecture
 
- 
-
-
-
-
+![Architecture](https://imgur.com/undefined)
 
 ### Datasource
 Our existing Excel file contains the following data model
